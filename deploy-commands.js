@@ -15,7 +15,7 @@ const rest = new REST({ version: '10' }).setToken(process.env.TOKEN);
     console.log('Registrando comandos...');
 
     await rest.put(
-  Routes.applicationCommands('1498440774721867846'),
+  Routes.applicationCommands('1528619250091032698'),
   { body: commands }
 );
 

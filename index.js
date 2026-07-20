@@ -97,18 +97,18 @@ async function enviarPainel(canal) {
     .addOptions(listaAcoes.map(a => ({ label: a, value: a })));
 
   const embed = new EmbedBuilder()
-    .setTitle('🚨 RELATÓRIO DE AÇÕES - BGK')
+    .setTitle('🚨 RELATÓRIO DE AÇÕES - CALI')
     .setDescription(
-      `> 🟡 **Sistema de gerenciamento de ações**\n` +
+      `> 🔵 **Sistema de gerenciamento de ações**\n` +
       `> 📋 Escolha uma operação no menu abaixo\n\n` +
       `⚠️ *Controle total das ações em tempo real*`
     )
-    .setColor('#ffff00') // 🔥 AMARELO NEON
-    .setImage('https://media.discordapp.net/attachments/1498441095560823034/1498442220418629752/icone.png') // 🔥 TROCADO AQUI
-    .setThumbnail('https://media.discordapp.net/attachments/1498441095560823034/1498442220418629752/icone.png')
+    .setColor('#00BFFF') // 🔥 AMARELO NEON
+    .setImage('https://media.discordapp.net/attachments/1498166599495192727/1528121556503498853/file_00000000a3c8820e994ae9f55913f43c.png?ex=6a5e771a&is=6a5d259a&hm=cbc4922eac96b83ae16d2ff28e1f182353bcc549161eadd641e6ccaaefc4e653&=&format=webp&quality=lossless&width=1521&height=856') // 🔥 TROCADO AQUI
+    .setThumbnail('https://media.discordapp.net/attachments/1498166599495192727/1528121556503498853/file_00000000a3c8820e994ae9f55913f43c.png?ex=6a5e771a&is=6a5d259a&hm=cbc4922eac96b83ae16d2ff28e1f182353bcc549161eadd641e6ccaaefc4e653&=&format=webp&quality=lossless&width=1521&height=856')
     .setFooter({
-      text: 'BGK • Sistema de Ações',
-      iconURL: 'https://media.discordapp.net/attachments/1498441095560823034/1498442220418629752/icone.png'
+      text: 'CALI • Sistema de Ações',
+      iconURL: 'https://media.discordapp.net/attachments/1498166599495192727/1528121556503498853/file_00000000a3c8820e994ae9f55913f43c.png?ex=6a5e771a&is=6a5d259a&hm=cbc4922eac96b83ae16d2ff28e1f182353bcc549161eadd641e6ccaaefc4e653&=&format=webp&quality=lossless&width=1521&height=856'
     })
     .setTimestamp();
 
@@ -158,7 +158,7 @@ client.on('interactionCreate', async (interaction) => {
         { name: `Participantes (0/${limite})`, value: 'Nenhum', inline: false },
         { name: 'Resultado', value: 'Aguardando definição...', inline: false }
       )
-      .setColor('#ffff00');
+      .setColor('#00BFFF');
 
     const botoes = new ActionRowBuilder().addComponents(
       new ButtonBuilder().setCustomId(`entrar_${nome}`).setLabel('Participar').setStyle(ButtonStyle.Success),
@@ -298,7 +298,7 @@ function atualizarEmbed(interaction, nome) {
       { name: `Participantes (${acao.participantes.length}/${acao.limite})`, value: lista, inline: false },
       { name: 'Resultado', value: 'Aguardando definição...', inline: false }
     )
-    .setColor('#ffff00');
+    .setColor('#00BFFF');
 
   interaction.update({
     embeds: [embed],
